@@ -1,0 +1,21 @@
+para usar el proyecto debes correr los siguientes comandos:
+Para instalar las dependencias del backend, ejecuta en la terminal
+
+pip install -r requirements.txt
+
+Para el frontend (React), ejecuta en la carpeta my-weather-app
+
+npm install
+
+Para ejecutar el proyecto, agrega estas instrucciones al archivo
+
+...existing code...
+Para ejecutar el backend (FastAPI), usa el siguiente comando:
+
+uvicorn main:app --reload
+
+Para ejecutar el frontend (React), dentro de la carpeta my-weather-app, usa:
+
+npm start
+...existing code...
+
